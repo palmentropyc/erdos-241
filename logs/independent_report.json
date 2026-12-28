@@ -1,0 +1,121 @@
+{
+  "script": "verify_independent.py",
+  "symbolic": {
+    "symbolic_identities": 8,
+    "rigidity_checked_up_to": 5000
+  },
+  "poly_exhaustion": [
+    {
+      "q": 3,
+      "irred_dep_total": 6,
+      "reps_checked": 6,
+      "max_extra": 0,
+      "time_s": 0.0
+    },
+    {
+      "q": 5,
+      "irred_dep_total": 30,
+      "reps_checked": 30,
+      "max_extra": 0,
+      "time_s": 0.001
+    },
+    {
+      "q": 7,
+      "irred_dep_total": 84,
+      "reps_checked": 84,
+      "max_extra": 5,
+      "time_s": 0.012
+    },
+    {
+      "q": 13,
+      "irred_dep_total": 546,
+      "reps_checked": 50,
+      "max_extra": 9,
+      "time_s": 0.058
+    }
+  ],
+  "finite_unreduced": [
+    {
+      "q": 4,
+      "M": 85,
+      "twist": 7,
+      "mod": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "units_checked": 64,
+      "time_s": 0.009
+    },
+    {
+      "q": 7,
+      "M": 400,
+      "twist": 11,
+      "mod": [
+        5,
+        6,
+        6,
+        1,
+        1
+      ],
+      "units_checked": 160,
+      "time_s": 0.214
+    }
+  ],
+  "obryant_q11": {
+    "q": 11,
+    "conway_match": true,
+    "classes": 6,
+    "total_sets_covered": 132
+  },
+  "twisted_witnesses": [
+    {
+      "family": "BoseCh_4(3)",
+      "twist": 7,
+      "set": [
+        7,
+        23,
+        25
+      ],
+      "m": 41,
+      "shift": 40
+    },
+    {
+      "family": "BoseCh_4(5)",
+      "twist": 11,
+      "set": [
+        79,
+        117,
+        359,
+        415,
+        551
+      ],
+      "m": 313,
+      "shift": 312
+    },
+    {
+      "family": "Singer_5(3)",
+      "twist": 5,
+      "set": [
+        0,
+        70,
+        184,
+        236
+      ],
+      "m": 183,
+      "shift": 0
+    }
+  ],
+  "controls": {
+    "neg_reducible_quartic_breaks_bound": 7,
+    "neg_perturbed_singer3_breaks_b3": true,
+    "neg_singer3_q7_rejects_d3": true
+  },
+  "total_time_s": 0.357
+}

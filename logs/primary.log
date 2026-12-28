@@ -1,0 +1,28 @@
+=== [Primary] Verifying Theorem 1 & Theorem 2 on Singer_3(q, b) ===
+  PASS q= 2 (M=  15): sets=  6, trans= 2, affine=1 (Burnside=1), non_frob=0, max_extra=0 (0.0s)
+  PASS q= 3 (M=  40): sets= 12, trans= 3, affine=2 (Burnside=2), non_frob=0, max_extra=0 (0.001s)
+  PASS q= 4 (M=  85): sets= 20, trans= 4, affine=1 (Burnside=1), non_frob=0, max_extra=2 (0.002s)
+  PASS q= 5 (M= 156): sets= 30, trans= 5, affine=3 (Burnside=3), non_frob=0, max_extra=0 (0.006s)
+  PASS q= 7 (M= 400): sets= 56, trans= 7, affine=4 (Burnside=4), non_frob=0, max_extra=5 (0.027s)
+  PASS q= 8 (M= 585): sets= 72, trans= 8, affine=2 (Burnside=2), non_frob=0, max_extra=0 (0.036s)
+  PASS q= 9 (M= 820): sets= 90, trans= 9, affine=3 (Burnside=3), non_frob=0, max_extra=0 (0.162s)
+  PASS q=11 (M=1464): sets=132, trans=11, affine=6 (Burnside=6), non_frob=0, max_extra=0 (0.09s)
+  PASS q=13 (M=2380): sets=182, trans=13, affine=7 (Burnside=7), non_frob=0, max_extra=9 (0.176s)
+=== [Primary] Verifying Theorem 3 (O'Bryant Question 3: Bruhat inversion) ===
+  PASS h=2, q=3: valid_b=12, PGL_2 orbits=1 (exact match)
+  PASS h=2, q=4: valid_b=20, PGL_2 orbits=1 (exact match)
+  PASS h=3, q=3: valid_b=36, PGL_2 orbits=3 (exact match)
+  PASS h=3, q=4: valid_b=80, PGL_2 orbits=4 (exact match)
+  PASS h=3, q=5: valid_b=150, PGL_2 orbits=5 (exact match)
+  PASS h=4, q=2: valid_b=30, PGL_2 orbits=5 (exact match)
+  PASS h=4, q=3: valid_b=120, PGL_2 orbits=10 (exact match)
+=== [Primary] Verifying Theorem 4 (Explicit non-Frobenius multipliers) ===
+  PASS BoseCh_4(3) (T^4-T^2-1), M=80: m=41 not in [1, 3, 9, 27], shift=40, set=[5, 11, 59]
+  PASS BoseCh_4(5) (T^4+2), M=624: m=313 not in [1, 5, 25, 125], shift=312, set=[117, 175, 319, 407, 503]
+  PASS Singer_5(3) (T^6-T^2+1), M=364: m=183 not in [1, 3, 9, 27, 81, 243], shift=0, set=[0, 14, 120, 328]
+=== [Primary] Running Positive & Negative Controls ===
+  PASS control pos_bosech3_q2_d3_detected: True
+  PASS control neg_singer5_q3_b1_rejects_183: True
+  PASS control neg_singer3_q4_rejects_d3: True
+  PASS control neg_b3_checker_rejects_collision: True
+=== [Primary] ALL CHECKS PASSED in 0.53s ===
