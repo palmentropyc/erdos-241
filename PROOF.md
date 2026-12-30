@@ -22,7 +22,7 @@ Let $f(N)$ be the maximum cardinality of a $B_3$-set $A \subseteq \{1,\dots,N\}$
    - (vii) $r_0 \theta^b + t_0 \theta^{e+b} + w_0 \theta^e \in \mathbb{F}_q$ for some $r_0, t_0, w_0 \in \mathbb{F}_q$ with $(r_0, t_0) \neq (0, 0)$.
 
    In Section 7 of `arXiv:2308.12406`, O'Bryant posed:
-   - **Question 2:** Are the conditions of Theorem 4 also necessary for affine equivalence (for $\operatorname{BoseCh}_h$ and for $\operatorname{Singer}_h$)?
+   - **Question 2:** Are the conditions of Theorem 4 also necessary for affine equivalence (for $\operatorname{BoseCh}_h$ and for $\operatorname{Singer}_h$)? (The printed text asks whether the conditions are "necessary … sufficient?". Theorem 4 already says that they are sufficient, so we read Question 2 as a question about necessity.)
    - **Question 3:** In Theorem 4(vii), can one assume without loss of generality that $r_0 = 0$ and $t_0 = 1$?
    - **Question 4 (multiplier clause):** Generalize Halberstam and Laxton's characterization of multipliers of $\operatorname{BoseCh}_2(q, 1)$ (and Singer difference sets) to $h > 2$, and also to Singer sets.
 3. **Prior work on $\operatorname{BoseCh}_3$.** Latour (`doi:10.5281/zenodo.24764084`, December 2026) settled Question 2 and the multiplier clause of Question 4 for the cubic Bose–Chowla family $\operatorname{BoseCh}_3(q, b)$ ($h = 3$, all prime powers $q \ge 3$, with $q = 2$ as an exception where all units mod $7$ occur), using completion of punctured lines in the projective plane $\mathrm{PG}(2, q)$ and Weil's bound to remove a norm factor. Latour explicitly left open both the Singer family $\operatorname{Singer}_h(q, b)$ (including $h = 3$, where $S_\eta$ is a line in $\mathrm{PG}(3, q)$ rather than a hyperplane) and Bose–Chowla sets for $h \ge 4$.
